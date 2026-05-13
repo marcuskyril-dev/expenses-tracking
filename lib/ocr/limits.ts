@@ -1,0 +1,10 @@
+export const OCR_DAILY_USER_LIMIT = 25;
+export const OCR_MONTHLY_HOUSEHOLD_LIMIT = 500;
+export const OCR_MAX_ITEMS = 40;
+
+export const OCR_MAX_IMAGE_BYTES = 2 * 1024 * 1024;
+export const OCR_MAX_IMAGE_WIDTH_PX = 1400;
+export const OCR_MAX_IMAGE_HEIGHT_PX = 3600;
+export const OCR_IMAGE_MIN_JPEG_QUALITY = 0.72;
+export const OCR_IMAGE_INITIAL_JPEG_QUALITY = 0.9;
+export const OCR_IMAGE_JPEG_QUALITY_STEP = 0.05;
